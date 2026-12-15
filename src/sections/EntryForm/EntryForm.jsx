@@ -55,6 +55,7 @@ function EntryForm({ mes, categorias, aoAdicionar }) {
     };
 
     aoAdicionar(novoLancamento);
+    setCampos({ ...campos, valor: '', nota: '' });
   }
 
   const categoriasDoTipo = categorias.filter(
